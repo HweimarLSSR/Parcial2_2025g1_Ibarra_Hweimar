@@ -1,6 +1,4 @@
-/* ==============================
-   ESTILOS UNIFICADOS CODERHUB
-   ============================== */
+
 .coderhub {
   font-family: "Poppins", sans-serif;
   background: #f8fafc;
@@ -8,7 +6,7 @@
   line-height: 1.6;
 }
 
-/* NAVBAR */
+
 .coderhub .navbar {
   background: linear-gradient(90deg, #0d6efd, #6610f2);
   box-shadow: 0 4px 15px rgba(0,0,0,0.25);
@@ -23,7 +21,7 @@
   transform: scale(1.1);
 }
 
-/* HERO */
+
 .coderhub .hero {
   background: linear-gradient(135deg, #0d6efd, #6610f2);
   color: #fff;
@@ -42,7 +40,7 @@
   box-shadow: 0 8px 25px rgba(0,0,0,0.3);
 }
 
-/* SECCIONES */
+
 .coderhub section {
   margin-bottom: 4rem;
 }
@@ -53,7 +51,7 @@
   font-weight: 700;
 }
 
-/* CARDS */
+
 .coderhub .card {
   border: none;
   border-radius: 20px;
@@ -83,7 +81,7 @@
   transform: rotate(10deg) scale(1.2);
 }
 
-/* BOTONES */
+
 .coderhub .btn-primary {
   background: linear-gradient(90deg, #0d6efd, #6610f2);
   border: none;
@@ -106,7 +104,7 @@
   color: #fff;
 }
 
-/* FORMULARIO */
+
 .coderhub .form-control {
   border-radius: 12px;
   box-shadow: 0 2px 6px rgba(0,0,0,0.05);
@@ -117,13 +115,12 @@
   box-shadow: 0 0 12px rgba(102,16,242,0.4);
 }
 
-/* MAPA */
 .coderhub iframe {
   border-radius: 15px;
   box-shadow: 0 5px 20px rgba(0,0,0,0.15);
 }
 
-/* FOOTER */
+
 .coderhub footer {
   background: #111;
   padding: 2rem 0;
