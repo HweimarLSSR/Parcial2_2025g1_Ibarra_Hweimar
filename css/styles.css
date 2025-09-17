@@ -1,0 +1,140 @@
+/* ==============================
+   ESTILOS UNIFICADOS CODERHUB
+   ============================== */
+.coderhub {
+  font-family: "Poppins", sans-serif;
+  background: #f8fafc;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.coderhub .navbar {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+}
+.coderhub .nav-link {
+  color: #e2e8f0 !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.coderhub .nav-link:hover {
+  color: #fff !important;
+  transform: scale(1.1);
+}
+
+/* HERO */
+.coderhub .hero {
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  color: #fff;
+  padding: 6rem 0;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  text-align: left;
+}
+.coderhub .hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+.coderhub .hero img {
+  max-height: 350px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* SECCIONES */
+.coderhub section {
+  margin-bottom: 4rem;
+}
+.coderhub .section-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* CARDS */
+.coderhub .card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.coderhub .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+.coderhub .card img {
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.coderhub .card:hover img {
+  transform: scale(1.08);
+}
+.coderhub .card i {
+  font-size: 2.5rem;
+  color: #0d6efd;
+  transition: 0.3s;
+}
+.coderhub .card:hover i {
+  color: #6610f2;
+  transform: rotate(10deg) scale(1.2);
+}
+
+/* BOTONES */
+.coderhub .btn-primary {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  border: none;
+  border-radius: 30px;
+  padding: 0.7rem 2rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.coderhub .btn-primary:hover {
+  background: linear-gradient(90deg, #6610f2, #0d6efd);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.coderhub .btn-outline-secondary {
+  border-radius: 30px;
+  padding: 0.6rem 1.5rem;
+}
+.coderhub .btn-outline-secondary:hover {
+  background: #6610f2;
+  color: #fff;
+}
+
+/* FORMULARIO */
+.coderhub .form-control {
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: all 0.3s;
+}
+.coderhub .form-control:focus {
+  border-color: #6610f2;
+  box-shadow: 0 0 12px rgba(102,16,242,0.4);
+}
+
+/* MAPA */
+.coderhub iframe {
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* FOOTER */
+.coderhub footer {
+  background: #111;
+  padding: 2rem 0;
+}
+.coderhub footer a {
+  font-size: 1.5rem;
+  margin: 0 0.6rem;
+  color: #fff;
+  transition: 0.3s;
+}
+.coderhub footer a:hover {
+  color: #0d6efd;
+  transform: scale(1.2);
+}
